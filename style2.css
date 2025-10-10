@@ -1,0 +1,726 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body{
+    overflow: hidden;
+    background-image: url("lel2.gif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 104vh;
+}
+
+.dino{
+    background-image: url("5e67d346-bcb6-4907-bd8c-d1c3412f2011.png");
+    height: 135px;
+    width: 135px;
+    bottom: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 20vw;
+    transition: left 0.05s ease-out;
+}
+
+@keyframes fly {
+    from{
+        offset-distance: 0%;
+    }
+    to{
+        offset-distance: 100%;
+    }
+}
+
+.obstacle{
+    visibility: visible;
+    background-image: url("plane.png");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+    height: 180px;
+    top: -500px;
+    height: -500px;
+    width: 180px;
+    position:absolute;
+}
+.obstacleAni{
+    
+    animation: visi 14s linear  ;
+}
+
+@keyframes visi {
+    0%{
+        top: -170px;
+        left: 100px;
+    }
+    10%{
+        top: 10px;
+        left: 100px;
+    }
+    20%{
+        top: 10px;
+        left: 100px;
+    }
+
+    45%{
+        top: 10px;
+        left:1100px;
+    }
+    50%{
+        top: 10px;
+        left:1100px;
+    }
+    55%{
+        top: 10px;
+        left:1100px;
+    }
+    100%{
+        top: 10px;
+        left: 100px;
+    }
+    80%{
+        top: 10px;
+        left: 100px;
+    }
+    90%{
+        top: 10px;
+        left: 100px;
+    }
+    100%{
+        top: -170px;
+        left: 100px;
+    }
+}
+
+.obstacle2{
+    visibility: visible;
+    background-image: url("plane.png");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+    height: 180px;
+    top: -500px;
+    height: -500px;
+    width: 180px;
+    position:absolute;
+}
+
+.obstacleAni2{
+    visibility: visible ;
+    animation: visi2 14s linear ;
+}
+
+@keyframes visi2 {
+    0%{
+        top: -170px;
+        left:1100px;
+    }
+    
+    10%{
+        top: 10px;
+        left: 1100px;
+    }
+    20%{
+        top: 10px;
+        left:1100px;
+    }
+
+    45%{
+        top: 10px;
+        left: 100px;
+    }
+    50%{
+        top: 10px;
+        left: 100px;
+    }
+    55%{
+        top: 10px;
+        left: 100px;
+    }
+    80%{
+        top: 10px;
+        left:1100px;
+    }
+    90%{
+        top: 10px;
+        left:1100px;
+    }
+    100%{
+        top: -170px;
+        left: 1100px;
+    }
+}
+    
+.gameover{
+    visibility: hidden;
+    font-size: 40px;
+    position:absolute ;
+    top: 28%;
+    left: 43%;
+    color: white;
+}
+
+.scoreCount{
+    position: absolute;
+    top: 75%;
+    left: 85%;
+    font-size: 30px;
+    color: white;
+}
+
+.bullet {
+    visibility: hidden;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffd85a, #ff9e00 70%, #ff6a00 90%);
+      box-shadow: 0 0 15px 5px #ffae00;
+      position: absolute;
+    
+    }
+
+.bullet1{
+    visibility: visible;
+    animation: fire1 10s linear forwards;
+}
+
+@keyframes fire1 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 151px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+            left: 151px;
+            opacity: 0;
+        }
+}
+
+.bullet2{
+    visibility: visible;
+    animation: fire2 10s linear forwards;
+}
+
+@keyframes fire2 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 303px;
+        opacity: 1;
+        }
+        100%{
+        top: 600px;
+        left: 303px;
+            opacity: 0;
+        }
+}
+
+.bullet3{
+    visibility: visible;
+    animation: fire3 10s linear forwards;
+}
+
+@keyframes fire3 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 455px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+        left: 455px;
+            opacity: 0;
+        }
+}
+
+.bullet4{
+    visibility: visible;
+    animation: fire4 10s linear forwards;
+}
+
+@keyframes fire4 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 607px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+        left: 607px;
+            opacity: 0;
+        }
+}
+
+.bullet5{
+    visibility: visible;
+    animation: fire5 10s linear forwards;
+}
+
+@keyframes fire5 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 759px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+        left: 759px;
+            opacity: 0;
+        }
+}
+
+.bullet6{
+    visibility: visible;
+    animation: fire6 10s linear forwards;
+}
+
+@keyframes fire6 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 910px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+        left: 910px;
+            opacity: 0;
+        }
+}
+
+.bullet7{
+    visibility: visible;
+    animation: fire7 10s linear forwards;
+}
+
+@keyframes fire7 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 1062px;
+        opacity: 1;
+        }
+        100%{
+            top: 600px;
+        left: 1062px;
+            opacity: 0;
+        }
+}
+
+.bullet8{
+    visibility: visible;
+    animation: fire8 10s linear forwards;
+}
+
+@keyframes fire8 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    
+        99%{
+            opacity: 0;
+            top: 600px;
+        left: 1214px;
+        }
+        100% {
+        top: 600px;
+        left: 1214px;
+        opacity: 1;
+        }
+}
+
+.bullet9{
+    visibility: visible;
+    animation: fire9 10s linear forwards;
+}
+
+@keyframes fire9 {
+    0% {
+        left: 180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 1340px;
+        opacity: 1;
+        }
+        100%{
+            opacity: 0;
+            top: 600px;
+        left: 1340px;
+        }
+}
+
+
+.bullet10{
+    visibility: visible;
+    animation: fire10 10s linear forwards;
+}
+
+@keyframes fire10 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 1290px;
+        opacity: 1;
+        }
+        100%{
+            opacity: 0;
+            top: 600px;
+        left: 1290px;
+        }
+}
+
+.bullet11{
+    visibility: visible;
+    animation: fire11 10s linear forwards;
+}
+
+@keyframes fire11 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 1139px;
+        opacity: 1;
+        }
+        100%{
+            opacity: 0;
+            top: 600px;
+        left: 1139px;
+        }
+}
+
+.bullet12{
+    visibility: visible;
+    animation: fire12 10s linear forwards;
+}
+
+@keyframes fire12 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 988px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 988px;
+    }
+}
+
+.bullet13{
+    visibility: visible;
+    animation: fire13 10s linear forwards;
+}
+
+@keyframes fire13 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 837px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 837px;
+    }
+}
+.bullet14{
+    visibility: visible;
+    animation: fire14 10s linear forwards;
+}
+
+@keyframes fire14 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 686px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 686px;
+    }
+}
+.bullet15{
+    visibility: visible;
+    animation: fire15 10s linear forwards;
+}
+
+@keyframes fire15 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 535px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 535px;
+    }
+}
+.bullet16{
+    visibility: visible;
+    animation: fire16 10s linear forwards;
+}
+
+@keyframes fire16 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 384px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 384px;
+    }
+}
+.bullet17{
+    visibility: visible;
+    animation: fire17 10s linear forwards;
+}
+
+@keyframes fire17 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 233px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 233px;
+    }
+}
+.bullet18{
+    visibility: visible;
+    animation: fire18 10s linear forwards;
+}
+
+@keyframes fire18 {
+    0% {
+        left: 1180px;
+        top: 180px;
+        opacity: 1;
+        }
+    80% {
+        opacity: 0.8;
+        }
+    99% {
+        top: 600px;
+        left: 82px;
+        opacity: 1;
+        }
+    100%{
+        opacity: 0;
+        top: 600px;
+        left: 82px;
+    }
+}
+
+.killed{
+    animation: killed 1s linear;
+}
+
+@keyframes killed {
+    25%{
+        bottom: 100px;
+    }
+    50%{
+        bottom: 250px;
+    }
+    75%{
+        bottom: 100px;
+    }
+    100%{
+        bottom: -500px;
+    }
+}
+
+#startScreen{
+    height: 100vh;
+    width: 100vw;    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:rgba(120,88,147,0.805);
+}
+
+#loading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40%;
+    height: 40%;
+    width: 40%;
+    color: white;
+    
+}
+
+#startBtn {
+    padding: 12px 25px;
+    font-size: 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.4s; 
+    
+}
+
+#startBtn:hover {
+    background-color: darkorange;
+    transform: scale(1.1) ;
+    
+}
+
+.reload{
+    visibility: hidden;
+    font-size: 20px;
+    width: 10vw;
+    height: 6vh;
+    cursor: pointer;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+    position: absolute;
+    top: 40%;
+    left: 45%;
+}
+
+.reload:hover{
+    transform: scale(1.1);
+    background-color:darkorange ;
+}

@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+    background-image: url("new\ bg.gif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100vw 100vh;
+}
+
+#startScreen{
+    height: 100vh;
+    width: 100vw;    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:rgba(120,88,147,0.5);
+}
+
+#loading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40%;
+    height: 40%;
+    width: 40%;
+    
+}
+
+h1{
+    color: white;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#startBtn {
+    padding: 12px 25px;
+    font-size: 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.4s; 
+    
+}
+
+#startBtn:hover {
+    background-color: darkorange;
+    transform: scale(1.1) ;
+    
+}
+
+img{
+    background: none;
+}
+
+.dino{
+    background-image: url(5e67d346-bcb6-4907-bd8c-d1c3412f2011.png);
+    height: 135px;
+    width: 250px;
+    bottom: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 20vw;
+}
+
+.killed{
+    animation: killed 1s linear;
+}
+
+@keyframes killed {
+    25%{
+        bottom: 100px;
+    }
+    50%{
+        bottom: 250px;
+    }
+    75%{
+        bottom: 100px;
+    }
+    100%{
+        bottom: -500px;
+    }
+}
+
+
+.obstacle{
+    height: 115px;
+    width: 250px;
+    transform :scaleX(-1);
+    background-image: url(dino_no_bg.gif);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    bottom: 0;
+    left: 40vw;
+}
+
+.gameover{
+    height: 10vh;
+    width: 40vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    position:absolute ;
+    text-align: center;
+    top: 10%;
+    left:30%;
+}
+
+.scoreCount {
+    font-size: 25px;
+    color: white;
+    position: absolute;
+    font-family: sans-serif;
+    top: 5%;
+    left: 80%;
+    width: 16%;
+    height: 5%;
+    border-radius: 2px;
+    padding: 3px;
+}
+.animateDino{
+    animation: dino 1.2s linear;
+}
+
+@keyframes dino {
+
+    0%{
+        bottom: 0;
+    }
+    25%{
+        bottom: 100px;
+    }
+    50%{
+        bottom: 250px;
+    }
+    75%{
+        bottom: 100px;
+    }
+    100%{
+        bottom: 0;
+    }
+}
+
+.obstacleAni{
+    animation: obs 5s linear infinite ;
+}
+
+@keyframes obs {
+    0%{
+       left: 120vw;
+    }    
+    100%{
+        left: -10vw;
+    }
+}
+
+p{
+    color: white;
+}
+
+.reload{
+    visibility: hidden;
+    font-size: 20px;
+    width: 10vw;
+    height: 6vh;
+    cursor: pointer;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+    position: absolute;
+    top: 25%;
+    left: 44%;
+}
+.reload:hover{
+    transform: scale(1.1);
+    background-color:darkorange ;
+}
+
